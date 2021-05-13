@@ -20,20 +20,20 @@ This is considered as an extra safe locker which open with a 4-8 digit passcode 
 
 | Sl.No | Components/parts used | Mechanism/Principle identified | Links |
 |-------|-----------------------|--------------------------------|-------|
-| 1. | Raspberry Pi + Accessories | A microcontroller | 
-| 2. | Light Dependent Resistor(LDR) | A sensor that measures the light intensity | 
-| 3. | Magnet sensor | A sensor that detects motion | 
-| 4. | RFID reader | A module that will give access to an admin | 
-| 5. | Barcode scanner | A module that will detect and read QR-codes |
-| 6. | Adafruit FPC Stick | A printed circuit for the scanner |
-| 7. | Keypad | A module that will be used to insert a code |
-| 8. | LED Strip | Lights that will light up the lockers and show their status |
-| 9. | 12V/4A power supply | Provides power |
-| 10. | Power Socket | A connector for power supply |
-| 11. | Heat shrink tubes | Isolation for the soldered parts |
-| 12. | Resistors | Components to make a safe circuit |
-| 13. | transistor(tip120) | Components to make a safe circuit |
-| 14. | Wires | Components to make a safe circuit |
+| 1. | Raspberry Pi + Accessories | A microcontroller | [https://res.cloudinary.com/rsc/image/upload/b_rgb:FFFFFF,c_pad,dpr_1.0,f_auto,q_auto,w_700/c_pad,w_700/F1111032-01?pgw=1;](https://res.cloudinary.com/rsc/image/upload/b_rgb:FFFFFF,c_pad,dpr_1.0,f_auto,q_auto,w_700/c_pad,w_700/F1111032-01?pgw=1;) |
+| 2. | Light Dependent Resistor(LDR) | A sensor that measures the light intensity | [https://tse3.mm.bing.net/th?id=OIP.Dt_Bwrh26QV5ckO0i7qCJAHaHa&pid=Api&P=0&w=300&h=300](https://tse3.mm.bing.net/th?id=OIP.Dt_Bwrh26QV5ckO0i7qCJAHaHa&pid=Api&P=0&w=300&h=300) |
+| 3. | Magnet sensor | A sensor that detects motion | [https://tse3.mm.bing.net/th?id=OIP.qZ33i6BAT4ey8nJw6bHgFwHaHa&pid=Api&P=0&w=300&h=300](https://tse3.mm.bing.net/th?id=OIP.qZ33i6BAT4ey8nJw6bHgFwHaHa&pid=Api&P=0&w=300&h=300) |
+| 4. | RFID reader | A module that will give access to an admin | [https://tse1.mm.bing.net/th?id=OIP.Xgd2EoCBtgzVQ9ylTE3-TQHaHa&pid=Api&P=0&w=300&h=300](https://tse1.mm.bing.net/th?id=OIP.Xgd2EoCBtgzVQ9ylTE3-TQHaHa&pid=Api&P=0&w=300&h=300) |
+| 5. | Barcode scanner | A module that will detect and read QR-codes | [https://tse3.mm.bing.net/th?id=OIP.URsanxmW10zz5_h52mC9QwHaHa&pid=Api&P=0&w=300&h=300](https://tse3.mm.bing.net/th?id=OIP.URsanxmW10zz5_h52mC9QwHaHa&pid=Api&P=0&w=300&h=300) |
+| 6. | Adafruit FPC Stick | A printed circuit for the scanner | [https://tse3.mm.bing.net/th?id=OIP.WOkBCSZKyv6DOaS0JuU_EgHaFj&pid=Api&P=0&w=226&h=170](https://tse3.mm.bing.net/th?id=OIP.WOkBCSZKyv6DOaS0JuU_EgHaFj&pid=Api&P=0&w=226&h=170) |
+| 7. | Keypad | A module that will be used to insert a code | [https://tse3.mm.bing.net/th?id=OIP.QawOMyokghtZiXh_d3yiugHaJs&pid=Api&P=0&w=300&h=300](https://tse3.mm.bing.net/th?id=OIP.QawOMyokghtZiXh_d3yiugHaJs&pid=Api&P=0&w=300&h=300) |
+| 8. | LED Strip | Lights that will light up the lockers and show their status | [https://tse2.mm.bing.net/th?id=OIP.m1Yw0iIBnlsyZ5A0meA5EQHaE7&pid=Api&P=0&w=260&h=174](https://tse2.mm.bing.net/th?id=OIP.m1Yw0iIBnlsyZ5A0meA5EQHaE7&pid=Api&P=0&w=260&h=174) |
+| 9. | 12V/4A power supply | Provides power | [https://tse3.mm.bing.net/th?id=OIP.r77Sr2ULcUtP1B3bQ-cwOAHaHa&pid=Api&P=0&w=300&h=300](https://tse3.mm.bing.net/th?id=OIP.r77Sr2ULcUtP1B3bQ-cwOAHaHa&pid=Api&P=0&w=300&h=300) |
+| 10. | Power Socket | A connector for power supply | [https://tse4.mm.bing.net/th?id=OIP.fkOzSB8Tacsvp3lgVn-5pwAAAA&pid=Api&P=0&w=300&h=300](https://tse4.mm.bing.net/th?id=OIP.fkOzSB8Tacsvp3lgVn-5pwAAAA&pid=Api&P=0&w=300&h=300) |
+| 11. | Heat shrink tubes | Isolation for the soldered parts | [https://tse3.mm.bing.net/th?id=OIP.tBDczVBLaTzSMmksDmXUzAHaFS&pid=Api&P=0&w=229&h=165](https://tse3.mm.bing.net/th?id=OIP.tBDczVBLaTzSMmksDmXUzAHaFS&pid=Api&P=0&w=229&h=165) |
+| 12. | Resistors | Components to make a safe circuit | [https://tse4.mm.bing.net/th?id=OIP.DeNrUsdYE7M_0rZcRGepuQHaHa&pid=Api&P=0&w=300&h=300](https://tse4.mm.bing.net/th?id=OIP.DeNrUsdYE7M_0rZcRGepuQHaHa&pid=Api&P=0&w=300&h=300) |
+| 13. | transistor(tip120) | Components to make a safe circuit | [https://tse1.mm.bing.net/th?id=OIP.8kwZa0CyzkWZ-S8I-Q2JgwHaHa&pid=Api&P=0&w=300&h=300](https://tse1.mm.bing.net/th?id=OIP.8kwZa0CyzkWZ-S8I-Q2JgwHaHa&pid=Api&P=0&w=300&h=300) |
+| 14. | Wires | Components to make a safe circuit | [https://tse1.mm.bing.net/th?id=OIP.vqPjO08ZGBvf5oLd6rdjRgHaE8&pid=Api&P=0&w=243&h=163](https://tse1.mm.bing.net/th?id=OIP.vqPjO08ZGBvf5oLd6rdjRgHaE8&pid=Api&P=0&w=243&h=163) |
 
 ## Observe in local market, online market and various labs of college and in and around your locality to find out relevant hints and ideas which can be helpful for your project.
 
@@ -63,4 +63,4 @@ This is considered as an extra safe locker which open with a 4-8 digit passcode 
 | 10. | Resistors | 199/- |
 | 11. | Transistor(tip120) | 199/- |
 | 12. | Wires | 169/- |
-| TOTAL |-----| 3078/- |
+| TOTAL |      | 3078/- |
