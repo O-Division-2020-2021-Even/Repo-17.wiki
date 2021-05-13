@@ -15,3 +15,52 @@ The desk drawer safe is made up of the premium quality steel and is featured wit
 ![Smart locker](https://www.businessinsider.in/thumb/msid-77727298,width-640,resizemode-4/Master.jpg)
 
 This is considered as an extra safe locker which open with a 4-8 digit passcode and also has a mechanical override with 2 keys. It has a capacity of 10 litres and is highly safe and is made up of steel. This locker is considered to be resilient and long-lasting. This model is featured with led displays, low battery indicator, it also has an auto-freeze mechanism that makes the keypad inactive for 5 minutes after 3 consecutive wrong passcode attempts. To make it even more convenient, this safe can retain the password when the batteries are removed. This steel locker provides extra protection with its passcode hiding option.
+
+## What all components do you feel are needed for your project? List out each components with details you have found out.
+
+| Sl.No | Components/parts used | Mechanism/Principle identified | Links |
+|-------|-----------------------|--------------------------------|-------|
+| 1. | Raspberry Pi + Accessories | A microcontroller | 
+| 2. | Light Dependent Resistor(LDR) | A sensor that measures the light intensity | 
+| 3. | Magnet sensor | A sensor that detects motion | 
+| 4. | RFID reader | A module that will give access to an admin | 
+| 5. | Barcode scanner | A module that will detect and read QR-codes |
+| 6. | Adafruit FPC Stick | A printed circuit for the scanner |
+| 7. | Keypad | A module that will be used to insert a code |
+| 8. | LED Strip | Lights that will light up the lockers and show their status |
+| 9. | 12V/4A power supply | Provides power |
+| 10. | Power Socket | A connector for power supply |
+| 11. | Heat shrink tubes | Isolation for the soldered parts |
+| 12. | Resistors | Components to make a safe circuit |
+| 13. | transistor(tip120) | Components to make a safe circuit |
+| 14. | Wires | Components to make a safe circuit |
+
+## Observe in local market, online market and various labs of college and in and around your locality to find out relevant hints and ideas which can be helpful for your project.
+
+### Local market places :-
+
+1. Tweaklabs :- Over exploration lab, KLE Technological University Campus, Hubli.
+
+### Online market places:-
+
+1. Flipcart
+1. Amazon India
+1. Snap deal
+
+## Cost Estimation :- 
+
+| Sl.no | Components | Cost |
+|-------|------------|------|
+| 1. | Raspberry Pi + Accessories | 420/- |
+| 2. | Light Dependent Resistor | 69/- |
+| 3. | magnet sensor | 199/- |
+| 4. | RFID reader | 499/- |
+| 5. | Adafruit FPC stick | 250/- |
+| 6. | LED strip | 250/- |
+| 7. | 12V/4A power supply | 499/- |
+| 8. | Power socket | 200/- |
+| 9. | Heat shrink tubes | 125/- |
+| 10. | Resistors | 199/- |
+| 11. | Transistor(tip120) | 199/- |
+| 12. | Wires | 169/- |
+| TOTAL |-----| 3078/- |
