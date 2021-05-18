@@ -16,7 +16,23 @@ The desk drawer safe is made up of the premium quality steel and is featured wit
 
 This is considered as an extra safe locker which open with a 4-8 digit passcode and also has a mechanical override with 2 keys. It has a capacity of 10 litres and is highly safe and is made up of steel. This locker is considered to be resilient and long-lasting. This model is featured with led displays, low battery indicator, it also has an auto-freeze mechanism that makes the keypad inactive for 5 minutes after 3 consecutive wrong passcode attempts. To make it even more convenient, this safe can retain the password when the batteries are removed. This steel locker provides extra protection with its passcode hiding option.
 
-## What all components do you feel are needed for your project? List out each components with details you have found out.
+
+#  DIY project for smartlocker 
+  
+  ## safe locker with smart key
+    
+
+![safe locker](https://i.ytimg.com/vi/4ucFsBE5BCk/maxresdefault.jpg)
+
+### This is one of the smart locker to protect jewels and other ornaments.Jewelry safes are burglary and fire safes made specifically to house jewelry and valuables.
+  ### These high safes are typically manufactured with interior jewelry chests of fine woods and fabric liners with arange of organizational configurations. 
+
+## Iron Godrej Locker
+![iron godrej locker](https://4.imimg.com/data4/BD/BN/MY-5865289/godrej-electronic-locker-500x500.jpg)
+### The godrej is a digital locker that comes with a multiple security features like hidden password entry,motorized bolts,and a telescopic slid for improved protection
+### The godrej safire electronic safe weights 82kgs and has acapacity of 40 litres .These safes are meticulously designed by the makers,keeping in mind the damages that can be caused due to fire. It can with stand fire for up to 90 minutes. 
+
+# What all components do you feel are needed for your project? List out each components with details you have found out.
 
 | Sl.No | Components/parts used | Mechanism/Principle identified | Links |
 |-------|-----------------------|--------------------------------|-------|
