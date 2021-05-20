@@ -7,7 +7,7 @@
 | SL.NO |  Questions  |  Answers  |   objective/Function/Constraint  |
 |-------|-------------|-----------|----------------------------------|
 | 1 | What is your budget?|not more than 3000Rs| Constraint |
-| 2 | How much capacity should the locker have?|  |Constraint|
+| 2 | How much capacity should the locker have?|1kg  |Constraint|
 | 3 |What should be the size of the locker?|should be less than 1 * 1 * 1 * feet| Constraint |
 | 4 |How many varieties of earrings you want to store|2 varieties| Constraint |
 | 5 |How many compartments do you need in the locker| 4-5 compartments| Constraint |
