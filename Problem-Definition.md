@@ -23,26 +23,26 @@
 # Identifying client's objectives 
 |        SL.NO          |            Objectives            | 
 |-----------|--------------------|
-| 1 |  Machine should be automatic  |
+| 1 |  Machine should be semi automatic  |
 | 2 |  Machine should be portable  |
-| 3 |  Machine should should be accessible to authorized users  |
+| 3 |  Machine should  be accessible to authorized users  |
 | 4 |  Machine should be user-friendly  |
 
 ## Problem definition version 1.1
-  Design an automatic smart locker, which should be automatic and which is not accessible to multiple users, it should be portable and user friendly.
+  Design an  semi automatic smart locker, which should be automatic and which is  accessible to authorised users, it should be portable and user friendly.
 
 # Identify constraints
 |     SL.NO     |        Constraints         |
 |---------------|----------------------------|
-| 1 | machine should be small size| 
+| 1 | machine should be size of 1*1*1 feet| 
 | 2 |machine should fix at least two types of earings|
 | 3 |machine should have 4-5 compartments|
-| 4 |machine of the locker should be within Rs-3000|
+| 4 |machine cost  should be within Rs-3000|
 
 
 ## Problem definition version 1.2 :-
 
-Design an automatic smart locker, which should be automatic and not accessible to multiple users, it should be portable and user friendly. The locker should have a fixed storage capacity and it should be square in shape. It should contain atleast two types of earings and it should have 4-5 compartments. The budget should not exceed more than 3000.
+Design an automatic smart locker, which should be automatic and  accessible to authorised users, it should be portable and user friendly. The locker should be  size of 1*1*1 feet and it should be square in shape. It should contain atleast two types of earings and it should have 4-5 compartments. The budget should not exceed more than 3000.
 
 ### 1.5 Establish Functions
 
@@ -55,4 +55,4 @@ Design an automatic smart locker, which should be automatic and not accessible t
 
 ## Problem definition Version 1.3 :-
 
-Design an automatic smart locker, which should be automatic and not accessible to multiple users, it should be portable and user friendly. The locker should have a fixed storage capacity and it should be square in shape. It should contain atleast two types of earings and it should have 4-5 compartments. The budget should not exceed more than 3000. Locker should have an additional feature to know if the box is open. It should have remote access to the lid, Also the locker should have autolock feature. The finishing of the locker should be clean.
+Design an automatic smart locker, which should be automatic and accessible to authorised users, it should be portable and user friendly. The locker should be the size of 1*1*1 feet and it should be square in shape. It should contain atleast two types of earings and it should have 4-5 compartments. The budget should not exceed more than 3000. Locker should have an additional features. It should have remote access to the lid, Also the locker should have autolock feature. 
