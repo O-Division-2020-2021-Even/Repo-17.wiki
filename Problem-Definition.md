@@ -15,17 +15,17 @@
 | 7 |What  shape do you refer| Square| Objective |
 | 8 |What kind of jewel do you want to keep in it| Earrings| Objective |
 | 9 |Locker should be fixed or portable?|portable| Objective |
-| 10 |Where do you want to keep this locker| Cupboard | Objective |
-| 11 |DO you want the remote access to the lid?|yes| Function |
-| 12 |Should it be Accessible to multiple users| No| Objective |
-| 13 |Should it have an autolock  feature |yes| Function |
+| 10 |DO you want the remote access to the lid?|yes| Function |
+| 11 |Should it be Accessible to multiple users| No| Objective |
+| 12 |Should it have an autolock  feature |yes| Function |
+
 
 # Identifying client's objectives 
 |        SL.NO          |            Objectives            | 
 |-----------|--------------------|
 | 1 |  Machine should be automatic  |
 | 2 |  Machine should be portable  |
-| 3 |  Machine should not be accessible to multiple users  |
+| 3 |  Machine should should be accessible to authorized users  |
 | 4 |  Machine should be user-friendly  |
 
 ## Problem definition version 1.1
