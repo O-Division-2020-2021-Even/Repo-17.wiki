@@ -35,7 +35,7 @@
 |     SL.NO     |        Constraints         |
 |---------------|----------------------------|
 | 1 | Locker should be small size| 
-| 2 |Locker should fixed storage capacity|
+| 2 |
 | 3 |Locker should fix at least two types of earings|
 | 4 |Locker should have 4-5 compartments|
 | 5 |Cost of the locker should be within Rs-3000|
