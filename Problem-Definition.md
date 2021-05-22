@@ -34,11 +34,11 @@
 # Identify constraints
 |     SL.NO     |        Constraints         |
 |---------------|----------------------------|
-| 1 | Locker should be small size| 
-| 2 |
-| 3 |Locker should fix at least two types of earings|
-| 4 |Locker should have 4-5 compartments|
-| 5 |Cost of the locker should be within Rs-3000|
+| 1 | machine should be small size| 
+| 2 |machine should fix at least two types of earings|
+| 3 |machine should have 4-5 compartments|
+| 4 |machine of the locker should be within Rs-3000|
+
 
 ## Problem definition version 1.2 :-
 
