@@ -48,10 +48,10 @@ Design an automatic smart locker, which should be automatic and not accessible t
 
 | SL.No | Functions |
 |-------|-----------|
-| 01 | Locker should have an additional feature to know if the box is open |
-| 02 | Locker should have the remote access to the lid |
-| 03 | Locker should have an autolock feature |
-| 04 | Finishing of the locker is done clean |
+| 01 | light should glow when the machine is open|
+| 02 | machine should have the remote access to the lid |
+| 03 | machine should have an autolock feature |
+
 
 ## Problem definition Version 1.3 :-
 
