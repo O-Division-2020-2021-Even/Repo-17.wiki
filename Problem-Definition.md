@@ -34,7 +34,7 @@
 # Identify constraints
 |     SL.NO     |        Constraints         |
 |---------------|----------------------------|
-| 1 | machine should be size of 1*1*1 feet| 
+| 1 | machine should be size of 1 * 1* 1 * feet| 
 | 2 |machine should fix at least two types of earings|
 | 3 |machine should have 4-5 compartments|
 | 4 |machine cost  should be within Rs-3000|
@@ -42,7 +42,7 @@
 
 ## Problem definition version 1.2 :-
 
-Design an automatic smart locker, which should be automatic and  accessible to authorised users, it should be portable and user friendly. The locker should be  size of 1*1*1 feet and it should be square in shape. It should contain atleast two types of earings and it should have 4-5 compartments. The budget should not exceed more than 3000.
+Design an automatic smart locker, which should be automatic and  accessible to authorised users, it should be portable and user friendly. The locker should be  size of 1 * 1 * 1 * feet and it should be square in shape. It should contain atleast two types of earings and it should have 4-5 compartments. The budget should not exceed more than 3000.
 
 ### 1.5 Establish Functions
 
@@ -55,4 +55,4 @@ Design an automatic smart locker, which should be automatic and  accessible to a
 
 ## Problem definition Version 1.3 :-
 
-Design an automatic smart locker, which should be automatic and accessible to authorised users, it should be portable and user friendly. The locker should be the size of 1*1*1 feet and it should be square in shape. It should contain atleast two types of earings and it should have 4-5 compartments. The budget should not exceed more than 3000. Locker should have an additional features. It should have remote access to the lid, Also the locker should have autolock feature. 
+Design an automatic smart locker, which should be automatic and accessible to authorised users, it should be portable and user friendly. The locker should be the size of 1 * 1 * 1 * feet and it should be square in shape. It should contain atleast two types of earings and it should have 4-5 compartments. The budget should not exceed more than 3000. Locker should have an additional features. It should have remote access to the lid, Also the locker should have autolock feature. 
