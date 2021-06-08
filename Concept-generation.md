@@ -30,6 +30,12 @@
 |4.|Alarm system|![](https://cdn-learn.adafruit.com/guides/cropped_images/000/001/866/medium640/IMG_5912.jpg?1520546149) BUZZER|![](https://i.pinimg.com/originals/8b/ab/f1/8babf12422440517201be73ac540b614.jpg) GLOWING LIGHT|![](https://www.projectsof8051.com/project-photos/1645-sms-based-bank-locker-security-system-using-gsm-technology-21.jpg) NOTIFY THROUGH MESSAGE|![](https://th.bing.com/th/id/Rc6fc6b4fe58794b99426d85f2ada74a2?rik=9uMulR%2fjVJ3%2b8w&riu=http%3a%2f%2fwww.pianola.com%2fppworks1.jpg&ehk=DMD33OWmMdJO3bp3L4TQ0gk2wIz0XWDjItFgQ5PH2aY%3d&risl=&pid=ImgRaw) MUSIC ALERT|
 |5.|Casing|![](https://pyxis.nymag.com/v1/imgs/991/f40/b4a653944cb0edb42c4899f0640f5c05ab-August.rsquare.w600.jpg) ROUND|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcdZNw-xIfRlxLOAaMorgfNzgrGXkUaLkn1w&usqp=CAU) SQUARE|![](https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/7e16f161e24ad54e914f499fa31c61a4/large.jpg) RECTANGLE|![](https://blog.madrax.com/hs-fs/hubfs/Madrax-Pie-Locker-Bike-Locker-MLP-4.png?width=600&name=Madrax-Pie-Locker-Bike-Locker-MLP-4.png) OTHERS|
 
+# GENERATED CONCEPTS
+DESIGN 2
+![](![a43d0f7a-fb3b-44b0-b20e-f4635ecff3ad](https://user-images.githubusercontent.com/84012469/121128424-0101e000-c849-11eb-8a2f-871d56a4f2b5.jpg))
+
+DESIGN 3
+
 
 
 
