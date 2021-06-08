@@ -31,6 +31,9 @@
 |5.|Casing|![](https://pyxis.nymag.com/v1/imgs/991/f40/b4a653944cb0edb42c4899f0640f5c05ab-August.rsquare.w600.jpg) ROUND|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcdZNw-xIfRlxLOAaMorgfNzgrGXkUaLkn1w&usqp=CAU) SQUARE|![](https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/7e16f161e24ad54e914f499fa31c61a4/large.jpg) RECTANGLE|![](https://blog.madrax.com/hs-fs/hubfs/Madrax-Pie-Locker-Bike-Locker-MLP-4.png?width=600&name=Madrax-Pie-Locker-Bike-Locker-MLP-4.png) OTHERS|
 
 # GENERATED CONCEPTS
+
+DESIGN 1 
+
 DESIGN 2
 ![](![a43d0f7a-fb3b-44b0-b20e-f4635ecff3ad](https://user-images.githubusercontent.com/84012469/121128424-0101e000-c849-11eb-8a2f-871d56a4f2b5.jpg))
 
