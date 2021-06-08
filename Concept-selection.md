@@ -35,3 +35,5 @@
 ||COST|-4|It is costlier than design 2 as it uses some standard parts in the music alert system.|
 
 # SELECTED DESIGN
+
+![](https://github.com/O-Division-2020-2021-Even/Repo-17/blob/main/wiki%20images/1.jpeg)
