@@ -36,7 +36,7 @@ DESIGN 1
 ![](https://github.com/O-Division-2020-2021-Even/Repo-17/blob/main/wiki%20images/1.jpeg)
 
 DESIGN 2
-![](![a43d0f7a-fb3b-44b0-b20e-f4635ecff3ad](https://user-images.githubusercontent.com/84012469/121128424-0101e000-c849-11eb-8a2f-871d56a4f2b5.jpg))
+![](https://github.com/O-Division-2020-2021-Even/Repo-17/blob/main/wiki%20images/2.jpeg)
 
 DESIGN 3
 
