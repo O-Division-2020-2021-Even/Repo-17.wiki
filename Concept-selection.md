@@ -34,4 +34,4 @@
 ||USE OF STANDARD PARTS|7|It consists of some standard parts as compared to design 2.|
 ||COST|-4|It is costlier than design 2 as it uses some standard parts in the music alert system.|
 
-##SELECTED DESIGN
+# SELECTED DESIGN
