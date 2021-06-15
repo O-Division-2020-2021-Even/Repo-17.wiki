@@ -27,6 +27,7 @@
 | 2 |  Machine should be portable  |
 | 3 |  Machine should  be accessible to authorized users  |
 | 4 |  Machine should be user-friendly  |
+|5| Machine should be square in shape|
 
 ## Problem definition version 1.1
   Design an  semi automatic smart locker, which should be automatic and which is  accessible to authorised users, it should be portable and user friendly.
