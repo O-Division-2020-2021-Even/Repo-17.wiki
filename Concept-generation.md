@@ -14,12 +14,6 @@
 |11||Accept the user's credentials|
 
 # FUNCTION TREE
-|LOCKING EARRINGS|USER INTERFACE|ALARM SYSTEM|CASING|
-|----------------|--------------|------------|------|
-|Open the box lid|Accept the user's credentials|Alert the user in case of unauthorized acces||
-|Hold the earrings|Accept the user's input|Glow light when the lid opens||
-|Store earrings in compartments||||
-|Close the box lid||||
 
 # MORPHOLOGICAL CHART
 |SNo.|Subfunctions|Means 1|Means 2|Means 3|Means 4|
