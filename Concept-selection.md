@@ -13,7 +13,7 @@
 |----------------|-------|--------|--------|--------|--------|
 |USER FRIENDLY |6|+|DATUM|+|+|
 |ACCESSIBILITY TO AUTHORIZED USERS|9|+|DATUM|-|-|
-|PORTABILITY|8|+|DATUM|+|+|
+|PORTABILITY|8|++|DATUM|+|+|
 |SAFETY|10|++|DATUM|-|-|
 |WEIGHT|4|+|DATUM|-|-|
 |COST|5|-|DATUM|+|+|
