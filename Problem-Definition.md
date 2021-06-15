@@ -18,6 +18,7 @@
 | 10 |DO you want the remote access to the lid?|yes| Function |
 | 11 |Should it be Accessible to multiple users| No| Objective |
 | 12 |Should it have an autolock  feature |yes| Function |
+| 13 | Should it be user friendly |Yes| Objective|
 
 
 # Identifying client's objectives 
@@ -28,6 +29,7 @@
 | 3 |  Machine should  be accessible to authorized users  |
 | 4 |  Machine should be user-friendly  |
 |5| Machine should be square in shape|
+
 
 ## Problem definition version 1.1
   Design an  semi automatic smart locker, which should be automatic and which is  accessible to authorised users, it should be portable and user friendly.
