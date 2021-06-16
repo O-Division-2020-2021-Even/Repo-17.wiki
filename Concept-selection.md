@@ -45,4 +45,4 @@
 
 # SELECTED DESIGN
 
-![](https://github.com/O-Division-2020-2021-Even/Repo-17/blob/main/wiki%20images/1.jpeg)
+![](https://github.com/O-Division-2020-2021-Even/Repo-17/blob/main/wikiimages/wiki_images/1.jpeg)
