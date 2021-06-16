@@ -36,10 +36,10 @@
 # Identify constraints
 |     SL.NO     |        Constraints         |
 |---------------|----------------------------|
-| 1 | machine should be size of 1 * 1* 1 * feet| 
-| 2 |machine should fix at least two types of earings|
-| 3 |machine should have 4-5 compartments|
-| 4 |machine cost  should be within Rs-3000|
+| 1 | Machine should be size of 1 * 1* 1 * feet| 
+| 2 |Machine should fix at least two types of earings|
+| 3 |Machine should have 4-5 compartments|
+| 4 |Machine cost  should be within Rs-3000|
 
 
 ## Problem definition version 1.2 :-
@@ -50,9 +50,9 @@ Design an automatic smart locker, which should be automatic and  accessible to a
 
 | SL.No | Functions |
 |-------|-----------|
-| 01 | light should glow when the machine is open|
-| 02 | machine should have the remote access to the lid |
-| 03 | machine should have an autolock feature |
+| 01 | Light should glow when the machine is open|
+| 02 | Machine should have the remote access to the lid |
+| 03 | Machine should have an autolock feature |
 
 
 ## Problem definition Version 1.3 :-
