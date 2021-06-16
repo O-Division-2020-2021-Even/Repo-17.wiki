@@ -55,3 +55,23 @@
 |3.|Casing Unit|
 
 # FUNCTION CLUSTERING
+
+
+# INTERACTION BETWEEN SUBSYTEMS
+|Interface Unit|Locking Unit|Casing Unit|
+|--------------|------------|-----------|
+|Material Interaction|||
+|Data Interaction|||
+|Spatial Interaction|||
+
+|Locking Unit|Interface Unit|Casing Unit|
+|------------|--------------|-----------|
+|Material Interaction|||
+|Data Interaction|||
+|Spatial Interaction|||
+
+|Casing Unit|Locking Unit|Interface Unit|
+|-----------|------------|--------------|
+|Material Interaction|||
+|Data Interaction|||
+|Spatial Interaction|||
