@@ -12,7 +12,7 @@
 |----------------|-------|--------|--------|--------|--------|
 |USER FRIENDLY |6|+|DATUM|+|+|
 |ACCESSIBILITY TO AUTHORIZED USERS|9|+|DATUM|-|-|
-|PORTABILITY|8|++|DATUM|+|-|
+|PORTABILITY|8|++|DATUM|-|-|
 |SAFETY|10|++|DATUM|+|+|
 |WEIGHT|4|+|DATUM|-|+|
 |SCORES(+)||55|0|19|11|
@@ -22,20 +22,20 @@
 # JUSTIFICATIONS FOR SCORE GIVEN
 |DESIGN NO.|OBJECTIVES|SCORE ALLOCATED|JUSTIFICATION FOR SCORES|
 |----------|----------|---------------|------------------------|
-|1|USER FRIENDLY|6|Design 1 is easy to use as compared to design 2 as it is controlled through a remote system.|
+|1| USER-FRIENDLY |6|Design 1 is easy to use as compared to design 2 as it is controlled through a remote system.|
 ||ACCESSIBILITY TO AUTHORIZED USERS|9|Design 1 is better than design 2 as it accepts only owner's fingerprint as input.|
-||PORTABILITY|16|It has better portability than design 2 as it is round in shape and smaller in size.|
+||PORTABILITY|16|It has better portability than design 2 as it is square in shape and smaller in size.|
 ||SAFETY|20|It is safer than design 2 as it has a fingerprint sensor and buzzer system to alert the user.|
-||WEIGHT|4|It has a higher cost than design 2 as it involves the use of standard parts while designing the remote system and buzzer system.|
+||WEIGHT|4|It weighs less as compared to design 2 as it is small in size.|
 |2|USER FRIENDLY|||
 ||ACCESSIBILITY TO AUTHORIZED USERS|||
 ||PORTABILITY|||
 ||SAFETY|||
 ||WEIGHT|||
-|3|USER FRIENDLY|6| Its safety is better than design 2 as it notifies the user immediately in case of unauthorized access.|
-||ACCESSIBILITY TO AUTHORIZED USERS|-9| Its ease of use is less than design 2 as it has a combination lock system and a password to remember.|
+|3| USER-FRIENDLY |6|It is easy to use as compared to design 2 as it consists of a slider crank mechanism and sliding door mechanism which can be used smoothly by the user.|
+||ACCESSIBILITY TO AUTHORIZED USERS|-9|Design 3 can be accessible to the unauthorized user as the mobile app can be logged in by anyone.| |
 ||PORTABILITY|8| It does not have better portability than design 2 as it has a bigger size.|
-||SAFETY|-10|Compared to design 2, no standards parts used.
+||SAFETY|-10|Its safety is better than design 2 as it notifies the user immediately in case of unauthorized access.|
 ||WEIGHT|-4|It has less cost of making than design 2 as no standard parts are used.|
 |4|USER FRIENDLY|6|Its safety is less compared to design 2 as the mobile app used here can be logged in in any phone and the latch mechanism can be opened by an unknown user.|
 ||ACCESIIBILITY TO AUTHORIZED USERS|-9| It's easy to use as compared to design 2 as it uses the mobile app for opening the lid of the smart locker.|
