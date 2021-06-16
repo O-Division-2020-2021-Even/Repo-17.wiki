@@ -12,7 +12,7 @@
 | 4 |How many varieties of earrings you want to store|2 varieties| Constraint |
 | 5 |How many compartments do you need in the locker| 4-5 compartments| Constraint |
 | 6 |What are the additional feature that you that you want?|A light should glow when the box is open| Function |
-| 7 |What  shape do you refer| Square| Objective |
+| 7 |What  shape do you refer| Square| Constraint |
 | 8 |What kind of jewel do you want to keep in it| Earrings| Objective |
 | 9 |Locker should be fixed or portable?|portable| Objective |
 | 10 |DO you want the remote access to the lid?|yes| Function |
