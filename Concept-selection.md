@@ -44,5 +44,5 @@
 ||WEIGHT|-4|It weighs lesser as compared to design 2 as it has smaller dimensions.|
 
 # SELECTED DESIGN
-DESIGN 1
+##DESIGN 1
 ![](https://github.com/O-Division-2020-2021-Even/Repo-17/blob/main/wikiimages/wiki_images/1.jpeg)
