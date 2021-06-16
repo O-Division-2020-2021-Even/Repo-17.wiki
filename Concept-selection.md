@@ -13,7 +13,7 @@
 |USER FRIENDLY |6|+|DATUM|+|+|
 |ACCESSIBILITY TO AUTHORIZED USERS|9|+|DATUM|-|-|
 |PORTABILITY|8|++|DATUM|+|-|
-|SAFETY|10|++|DATUM|-|+|
+|SAFETY|10|++|DATUM|+|+|
 |WEIGHT|4|+|DATUM|-|+|
 |SCORES(+)||55|0|19|11|
 |SCORES(-)||-5|0|-23|-31|
@@ -22,10 +22,10 @@
 # JUSTIFICATIONS FOR SCORE GIVEN
 |DESIGN NO.|OBJECTIVES|SCORE ALLOCATED|JUSTIFICATION FOR SCORES|
 |----------|----------|---------------|------------------------|
-|1|USER FRIENDLY|6|It is safer than design 2 as it has a fingerprint sensor and buzzer system to alert the user.|
-||ACCESSIBILITY TO AUTHORIZED USERS|9|It's easy to use as it is controlled through a remote system.|
+|1|USER FRIENDLY|6|Design 1 is easy to use as compared to design 2 as it is controlled through a remote system.|
+||ACCESSIBILITY TO AUTHORIZED USERS|9|Design 1 is better than design 2 as it accepts only owner's fingerprint as input.|
 ||PORTABILITY|16|It has better portability than design 2 as it is round in shape and smaller in size.|
-||SAFETY|20|It consists of standard parts than design 2 as it operates three functions that are the fingerprint sensor, buzzer system, and remote system.|
+||SAFETY|20|It is safer than design 2 as it has a fingerprint sensor and buzzer system to alert the user.|
 ||WEIGHT|4|It has a higher cost than design 2 as it involves the use of standard parts while designing the remote system and buzzer system.|
 |2|USER FRIENDLY|||
 ||ACCESSIBILITY TO AUTHORIZED USERS|||
