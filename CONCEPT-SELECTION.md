@@ -46,3 +46,12 @@
 # SELECTED DESIGN
 ## DESIGN 1
 ![](https://github.com/O-Division-2020-2021-Even/Repo-17/blob/main/wikiimages/wiki_images/1.jpeg)
+
+# PRODUCT ARCHITECTURE
+|SNO.|SUBSYSTEMS IDENTIFIED|
+|----|---------------------|
+|1.|Interface Unit|
+|2.|Locking Unit|
+|3.|Casing Unit|
+
+# FUNCTION CLUSTERING
