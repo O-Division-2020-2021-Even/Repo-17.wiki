@@ -11,8 +11,8 @@
 |DESIGN OBJECTIVE|WEIGHTS|DESIGN 1|DESIGN 2|DESIGN 3|DESIGN 4|
 |----------------|-------|--------|--------|--------|--------|
 |USER FRIENDLY |6|+|DATUM|+|+|
-|ACCESSIBILITY TO AUTHORIZED USERS|9|+|DATUM|-|-|
-|PORTABILITY|8|++|DATUM|-|-|
+|ACCESSIBILITY TO AUTHORIZED USERS|9|+|DATUM|+|-|
+|PORTABILITY|8|++|DATUM|-|+|
 |SAFETY|10|++|DATUM|+|+|
 |WEIGHT|4|+|DATUM|-|+|
 |SCORES(+)||55|0|19|11|
@@ -33,15 +33,15 @@
 ||SAFETY|||
 ||WEIGHT|||
 |3| USER-FRIENDLY |6|It is easy to use as compared to design 2 as it consists of a slider crank mechanism and sliding door mechanism which can be used smoothly by the user.|
-||ACCESSIBILITY TO AUTHORIZED USERS|-9|Design 3 can be accessible to the unauthorized user as the mobile app can be logged in by anyone.| |
-||PORTABILITY|8| It does not have better portability than design 2 as it has a bigger size.|
+||ACCESSIBILITY TO AUTHORIZED USERS|-9|Design 3 cannot be accessible to the unauthorized user as the numberlock password will be known only to the owner.| 
+||PORTABILITY|8| It does not have better portability than design 2 as it is bigger in size and has more weight.|
 ||SAFETY|-10|Its safety is better than design 2 as it notifies the user immediately in case of unauthorized access.|
-||WEIGHT|-4|It has less cost of making than design 2 as no standard parts are used.|
+||WEIGHT|-4|Design 3 weighs more as compared to design 2 as it is bigger in size.|
 |4|USER FRIENDLY|6|Its safety is less compared to design 2 as the mobile app used here can be logged in in any phone and the latch mechanism can be opened by an unknown user.|
-||ACCESIIBILITY TO AUTHORIZED USERS|-9| It's easy to use as compared to design 2 as it uses the mobile app for opening the lid of the smart locker.|
+||ACCESIIBILITY TO AUTHORIZED USERS|-9|Design 4 can be accessible to unauthorized user as the mobile app can be logged in by anyone.|
 ||PORTABILITY|8|Its portability is better than design 2 as it has small dimensions than design 2.|
-||SAFETY|-10|It consists of some standard parts as compared to design 2.|
-||WEIGHT|-4|It is costlier than design 2 as it uses some standard parts in the music alert system.|
+||SAFETY|-10|Design 4 is safer as compared to design 2 as it can alert the user through the music in case of unauthorised access.|
+||WEIGHT|-4|It weighs lesser as compared to design 2 as it has smaller dimensions.|
 
 # SELECTED DESIGN
 
