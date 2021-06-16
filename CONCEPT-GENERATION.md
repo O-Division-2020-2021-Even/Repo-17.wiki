@@ -14,7 +14,7 @@
 |11||Accept the user's credentials|
 
 # 2.2 FUNCTION TREE
-![function tree](https://github.com/O-Division-2020-2021-Even/Repo-17/blob/main/wikiimages/wiki_images/screen%20-%20Copy.png)
+![](https://github.com/O-Division-2020-2021-Even/Repo-17/blob/main/WhatsApp%20Image%202021-06-16%20at%2010.46.28%20PM.jpeg)
 
 
 
