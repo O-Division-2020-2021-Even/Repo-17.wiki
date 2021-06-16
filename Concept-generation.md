@@ -14,6 +14,35 @@
 |11||Accept the user's credentials|
 
 # FUNCTION TREE
+![function tree](https://github.com/O-Division-2020-2021-Even/Repo-17/blob/main/wikiimages/wiki_images/screen%20-%20Copy.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 # MORPHOLOGICAL CHART
 |SNo.|Subfunctions|Means 1|Means 2|Means 3|Means 4|
