@@ -62,4 +62,4 @@
 # DESIGN 3:
 ![](https://github.com/O-Division-2020-2021-Even/Repo-17/blob/main/wikiimages/wiki_images/3.jpeg)
 # DESIGN 4:
-![](https://github.com/O-Division-2020-2021-Even/Repo-17/blob/main/wikiimages/wiki_images/4.jpg)
+![](https://github.com/O-Division-2020-2021-Even/Repo-17/blob/main/wikiimages/wiki_images/4.4.jpg)
