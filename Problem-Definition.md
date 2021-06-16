@@ -19,7 +19,7 @@
 | 11 |Should it be Accessible to multiple users| No| Objective |
 | 12 |Should it have an autolock  feature |yes| Function |
 | 13 | Should it be user friendly |Yes| Objective|
-
+|14|What should be the weight of the machine|Lesser the better|Objective|
 
 # Identifying client's objectives 
 |        SL.NO          |            Objectives            | 
@@ -29,7 +29,7 @@
 | 3 |  Machine should  be accessible to authorized users  |
 | 4 |  Machine should be user-friendly  |
 |5| Machine should be square in shape|
-
+|6|Machine should be light weight|
 
 ## Problem definition version 1.1
   Design an  semi automatic smart locker, which should be automatic and which is  accessible to authorised users, it should be portable and user friendly.
