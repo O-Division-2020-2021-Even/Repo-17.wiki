@@ -21,7 +21,7 @@
 | 13 | Should it be user friendly |Yes| Objective|
 |14|What should be the weight of the machine|Lesser the better|Objective|
 
-# Identifying client's objectives 
+# 1.2 Identifying client's objectives 
 |        SL.NO          |            Objectives            | 
 |-----------|--------------------|
 | 1 |  Machine should be semi automatic  |
@@ -33,7 +33,7 @@
 ## Problem definition version 1.1
   Design an  semi automatic smart locker, which should be automatic and which is  accessible to authorised users, it should be portable and user friendly.
 
-# Identify constraints
+# 1.3 Identify constraints
 |     SL.NO     |        Constraints         |
 |---------------|----------------------------|
 | 1 | Machine should be size of 1 * 1* 1 * feet| 
@@ -46,7 +46,7 @@
 
 Design an automatic smart locker, which should be automatic and  accessible to authorised users, it should be portable and user friendly. The locker should be  size of 1 * 1 * 1 * feet and it should be square in shape. It should contain atleast two types of earings and it should have 4-5 compartments. The budget should not exceed more than 3000.
 
-### 1.5 Establish Functions
+### 1.4 Establish Functions
 
 | SL.No | Functions |
 |-------|-----------|
