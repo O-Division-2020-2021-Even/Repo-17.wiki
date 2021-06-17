@@ -61,18 +61,18 @@
 # INTERACTION BETWEEN SUBSYTEMS
 |Interface Unit|Locking Unit|Casing Unit|
 |--------------|------------|-----------|
-|Material Interaction|NO||
-|Data Interaction|YES||
-|Spatial Interaction|NO||
+|Material Interaction|NO|YES|
+|Data Interaction|YES|NO|
+|Spatial Interaction|NO|YES|
 
 |Locking Unit|Interface Unit|Casing Unit|
 |------------|--------------|-----------|
-|Material Interaction|YES||
-|Data Interaction|YES||
-|Spatial Interaction|YES||
+|Material Interaction|YES|NO|
+|Data Interaction|YES|NO|
+|Spatial Interaction|YES|YES|
 
 |Casing Unit|Locking Unit|Interface Unit|
 |-----------|------------|--------------|
-|Material Interaction|NO||
-|Data Interaction|YES||
-|Spatial Interaction|NO||
+|Material Interaction|NO|NO|
+|Data Interaction|YES|YES|
+|Spatial Interaction|NO|YES|
