@@ -1,6 +1,6 @@
-### Subsystemwise 3D model
+# Subsystemwise 3D model
 ## INTERFACE UNIT
-# Number lock
+###  Number lock
 1] Front wall
 
 2] Front panel
@@ -10,31 +10,31 @@
 4] Back wall
 
 ## LOCKING UNIT
-# Rack and pinion
+###  Rack and pinion
 1] Rack
 
 2] Pinion
 
-# DC Motor
+### DC Motor
 
-# Drawers
+###  Drawers
 
-# Linkage bars
+### Linkage bars
 
-# Screw
+###  Screw
 
-# Bolt
+###  Bolt
 
 ## CASING UNIT
-# Front side
+###  Front side
 
-# Back side
+###  Back side
 
-# Left side
+###  Left side
 
-# Right side
+###  Right side
 
-# Bottom side
+###  Bottom side
 
-# Top side
+###  Top side
  
